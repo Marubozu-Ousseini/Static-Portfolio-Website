@@ -2,34 +2,34 @@
 <rss version="2.0">
   <channel>
     <title>Ousseini Oumarou — Blog</title>
-    <link>https://ousseinioumarou.com/blog/</link>
+    <link>https://www.ousseinioumarou.com/blog/</link>
     <description>Articles on cloud, AI, and engineering by Ousseini Oumarou.</description>
     <language>en</language>
     <item>
       <title>UAE Agentic AI Readiness Consultant: Readiness Before Autonomy</title>
-      <link>https://ousseinioumarou.com/blog/uae-agentic-ai-readiness-consultancy.html</link>
-      <guid isPermaLink="true">https://ousseinioumarou.com/blog/uae-agentic-ai-readiness-consultancy.html</guid>
+      <link>https://www.ousseinioumarou.com/blog/uae-agentic-ai-readiness-consultancy.html</link>
+      <guid isPermaLink="true">https://www.ousseinioumarou.com/blog/uae-agentic-ai-readiness-consultancy.html</guid>
       <pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
       <description>A practical UAE and GCC guide to Agentic AI readiness assessment, process redesign, data governance, human-AI boundaries, upskilling, change management, and outcome measurement.</description>
     </item>
     <item>
       <title>I rebuilt my CV as an AI assistant</title>
-      <link>https://ousseinioumarou.com/blog/rebuilt-cv-as-ai-assistant.html</link>
-      <guid isPermaLink="true">https://ousseinioumarou.com/blog/rebuilt-cv-as-ai-assistant.html</guid>
+      <link>https://www.ousseinioumarou.com/blog/rebuilt-cv-as-ai-assistant.html</link>
+      <guid isPermaLink="true">https://www.ousseinioumarou.com/blog/rebuilt-cv-as-ai-assistant.html</guid>
       <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
       <description>How I replaced a static resume with Sensei, a conversational AI assistant built with API Gateway, Lambda, S3-backed retrieval, DynamoDB, and Bedrock.</description>
     </item>
     <item>
       <title>Introducing Ousseini Oumarou — Cloud &amp; AI Consultant</title>
-      <link>https://ousseinioumarou.com/blog/introducing-ousseini.html</link>
-      <guid isPermaLink="true">https://ousseinioumarou.com/blog/introducing-ousseini.html</guid>
+      <link>https://www.ousseinioumarou.com/blog/introducing-ousseini.html</link>
+      <guid isPermaLink="true">https://www.ousseinioumarou.com/blog/introducing-ousseini.html</guid>
       <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
       <description>Background, focus areas, and how I help teams with cloud and AI.</description>
     </item>
     <item>
       <title>Architecting Malafaareh — Modern E‑Commerce with AI on GCP Serverless</title>
-      <link>https://ousseinioumarou.com/blog/malafaareh-modern-ecommerce.html</link>
-      <guid isPermaLink="true">https://ousseinioumarou.com/blog/malafaareh-modern-ecommerce.html</guid>
+      <link>https://www.ousseinioumarou.com/blog/malafaareh-modern-ecommerce.html</link>
+      <guid isPermaLink="true">https://www.ousseinioumarou.com/blog/malafaareh-modern-ecommerce.html</guid>
       <pubDate>Tue, 10 Feb 2026 00:00:00 +0000</pubDate>
       <description>GCP serverless architecture, Firebase deploy/auth, and AI-powered recommendations and follow‑ups for Malafaareh.com.</description>
     </item>

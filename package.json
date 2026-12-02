@@ -6,7 +6,8 @@
   "scripts": {
     "generate:banner": "node scripts/generate-banner.js",
     "generate:favicons": "node scripts/generate-favicons.js",
-    "generate:blog-banner": "node scripts/generate-blog-banner.js"
+    "generate:blog-banner": "node scripts/generate-blog-banner.js",
+    "prerender": "node scripts/prerender.js"
   },
   "dependencies": {
     "sharp": "^0.33.3"

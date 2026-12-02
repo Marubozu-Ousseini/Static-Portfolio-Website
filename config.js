@@ -4,12 +4,12 @@ window.siteContent = {
     // Personal Information
     personalInfo: {
         name: "OUSSEINI OUMAROU",
-        title: "AI & Cloud Consultant",
-        subtitle: "I help teams build AI and cloud systems that are compliant, cost-efficient, and ready for real business use.",
-        heroPurpose: "Remote worldwide. Soon on the ground in the UAE and GCC, where AI adoption, sovereign cloud, and PDPL compliance are reshaping how companies operate.",
-        description: "I work with engineering teams and business owners to assess AI readiness, fix data foundations, design compliant cloud architecture, reduce cost, and deploy AI systems with clear controls. My work is remote-first worldwide, with a growing focus on UAE and GCC consulting.",
+        title: "Founder & CEO, Sijill-ai Ltd",
+        subtitle: "I help organisations in Dubai, the UAE and across the GCC adopt AI with confidence, from readiness and compliance to secure, cost-efficient systems that deliver real business value.",
+        heroPurpose: "Now based in Dubai, leading <strong>Sijill-ai Ltd</strong> from Dubai AI Campus, Innovation One, DIFC, and guiding companies through every stage of their AI adoption journey.",
+        description: "As Founder of Sijill-ai Ltd, an AI consultancy at Dubai AI Campus in DIFC, I partner with leadership and engineering teams to turn AI ambition into governed, measurable results. We assess AI readiness, build compliance in from day one, including UAE PDPL and sovereign cloud requirements, strengthen data foundations, design secure cloud architecture, and deploy AI systems with clear controls. We work on the ground in Dubai and remotely with clients worldwide.",
         email: "contact@ousseinioumarou.com",
-        phone: "+1(917) 672-6792",
+        phone: "+971 58 547 9799",
         socialLinks: {
             linkedin: "https://www.linkedin.com/in/marubozu",
             github: "https://github.com/Marubozu-Ousseini",
@@ -19,7 +19,7 @@ window.siteContent = {
         // Profile Picture Configuration
     // Option 1: Use a URL to your profile picture
     // Use the local image for best performance and reliability
-    profilePicture: "https://ousseinioumarou.com/images/profile-pic.jpg", // Use your live-domain image for indexing
+    profilePicture: "/images/profile-pic.jpg", // Use your live-domain image for indexing
         
         // Option 2: Use a local image file
         // Create a folder called "images" in your website directory and add your photo
@@ -271,7 +271,7 @@ window.siteContent = {
             outcomeLabel: "build waste avoided",
             outcome: "Prioritizes safe AI pilots and exposes data, compliance, cloud cost, and approval gaps before build spend.",
             technologies: ["AI Readiness", "PDPL-Aware Data Governance", "Sovereign Cloud Alignment", "AWS Bedrock", "Cost Optimization", "Human-AI Boundaries", "Outcome Metrics"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/cloud-ai-background.jpg",
+            image: "https://www.ousseinioumarou.com/images/cloud-ai-background.jpg",
             links: {
                 live: "#contact"
             }
@@ -284,7 +284,7 @@ window.siteContent = {
             outcomeLabel: "deployment risk reduced",
             outcome: "Improves release safety with gradual traffic shifts, validation checks, and fast rollback paths.",
             technologies: ["Terraform", "Google Cloud Run", "Cloud Build", "Bash/Shell", "PostgreSQL", "TypeScript"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/malafaareh2.png",
+            image: "https://www.ousseinioumarou.com/images/malafaareh2.png",
             links: {
                 live: "https://www.malafaareh.com"
             }
@@ -297,7 +297,7 @@ window.siteContent = {
             outcomeLabel: "baseline cloud cost reduced",
             outcome: "Delivers a scalable commerce platform with low baseline cost, secure secrets, and automated delivery.",
             technologies: ["Google Cloud Platform", "Terraform", "Cloud Run", "Cloud SQL", "Docker", "Node.js", "React/Vite", "Stripe API", "Cloud Build"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/malafaareh1.png", 
+            image: "https://www.ousseinioumarou.com/images/malafaareh1.png", 
             links: {
                 live: "https://malafaareh.com"
             }
@@ -310,7 +310,7 @@ window.siteContent = {
             outcomeLabel: "manual Q&A reduced",
             outcome: "Provides grounded portfolio answers with citations through a low-cost serverless AI architecture.",
             technologies: ["AWS Lambda", "API Gateway", "S3", "ETL data transformation", "DynamoDB", "Bedrock (Llama 3)", "JavaScript", "Precompute-RAG", "TF-IDF"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/chatbot.jpg",
+            image: "https://www.ousseinioumarou.com/images/chatbot.jpg",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/portfolio-chatbot"
@@ -324,7 +324,7 @@ window.siteContent = {
             outcomeLabel: "content update time saved",
             outcome: "Turns a static portfolio into a dynamic AI-assisted consulting site with structured content and fast rendering.",
             technologies: ["HTML", "CSS", "JavaScript", "AWS API Gateway", "AWS Lambda", "AWS Bedrock", "S3", "RAG (TF-IDF)", "Formspree"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/portfolio.png",
+            image: "https://www.ousseinioumarou.com/images/portfolio.png",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website"
@@ -338,7 +338,7 @@ window.siteContent = {
             outcomeLabel: "analytics setup automated",
             outcome: "Creates repeatable analytics storage and query infrastructure across S3, Glue, and Athena.",
             technologies: ["CloudShell Console", "S3 bucket", "Glue database and ETL", "Athena", "Lambda", "QuickSight"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/datalake.png",
+            image: "https://www.ousseinioumarou.com/images/datalake.png",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/NBADataLake-Day3-DevOpsAllStarsChallenge"
@@ -352,7 +352,7 @@ window.siteContent = {
             outcomeLabel: "API operations automated",
             outcome: "Runs sports data services through secure containers, managed API exposure, and cloud monitoring.",
             technologies: ["AWS Amazon ECS (Fargate)", "Amazon ECR", "API Gateway", "CloudWatch", "Python 3.x", "Docker", "IAM Security"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/API%20man.jpg",
+            image: "https://www.ousseinioumarou.com/images/API%20man.jpg",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/containerized-sports-api"
@@ -366,7 +366,7 @@ window.siteContent = {
             outcomeLabel: "media workflow automated",
             outcome: "Automates highlight ingestion and media conversion with containerized, repeatable AWS infrastructure.",
             technologies: ["CloudShell", "RapidAPI", "S3", "Terraform", "Docker", "ECR", "ECS", "VPC media endpoint"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/NCAA.png",
+            image: "https://www.ousseinioumarou.com/images/NCAA.png",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/NCAA-GameHighlights"
@@ -380,7 +380,7 @@ window.siteContent = {
             outcomeLabel: "downtime risk reduced",
             outcome: "Modernizes deployment by moving from a monolith to containerized microservices without downtime.",
             technologies: ["AWS CLI", "Copilot", "Docker", "VS Code", "EC2", "ECR", "ECS", "Fargate"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/mono.jpg",
+            image: "https://www.ousseinioumarou.com/images/mono.jpg",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/amazon-ecs-nodejs-microservices.git"
@@ -394,7 +394,7 @@ window.siteContent = {
             outcomeLabel: "data collection automated",
             outcome: "Automates sports data collection into cloud storage for repeatable analysis and reporting.",
             technologies: ["- Python 3.x", "AWS DynamoDB", "AWS Lambda", "AWS CloudWatch", "SportsData.io API", "Boto3 (AWS SDK)", "Python JSON Logger"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/Statistique.png",
+            image: "https://www.ousseinioumarou.com/images/Statistique.png",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/nba-stats-pipeline"
@@ -408,7 +408,7 @@ window.siteContent = {
             outcomeLabel: "manual alerting reduced",
             outcome: "Delivers real-time game alerts through event-driven serverless messaging workflows.",
             technologies: ["AWS", "Amazon SNS", "AWS Lambda", "Amazon EventBridge", "Python 3.x", "SportsData.io API", "Boto3 (AWS SDK)", "Twilio (for SMS)", "SMTP (for Email)"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/gameDay.png",
+            image: "https://www.ousseinioumarou.com/images/gameDay.png",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/30-Day-DevOps-Challenge_Day02game-day"
@@ -422,7 +422,7 @@ window.siteContent = {
             outcomeLabel: "data capture automated",
             outcome: "Captures real-time weather observations and stores timestamped records for historical tracking.",
             technologies: ["Python 3.x", "AWS (S3)", "OpenWeather API", "boto3 (AWS SDK)", "python-dotenv"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/weather.png",
+            image: "https://www.ousseinioumarou.com/images/weather.png",
             links: {
                 live: "#",
                 github: "https://github.com/Marubozu-Ousseini/30days-weather-dashboard-Yd--Dla-Gra"
@@ -436,7 +436,7 @@ window.siteContent = {
             outcomeLabel: "network isolation improved",
             outcome: "Enables controlled inter-VPC communication while preserving segmented cloud networking.",
             technologies: ["VPC", "AWS Console", "AWS Subnet", "VPC Peering"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/vpc.png",
+            image: "https://www.ousseinioumarou.com/images/vpc.png",
             links: {
                 live: "#",
                 github: "#"
@@ -450,7 +450,7 @@ window.siteContent = {
             outcomeLabel: "decision speed improved",
             outcome: "Turns real-time data streams into predictive analytics for e-commerce decision-making.",
             technologies: ["Python", "TensorFlow", "AWS SageMaker", "Apache Kafka", "React"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/AI%20analitics.jpg",
+            image: "https://www.ousseinioumarou.com/images/AI%20analitics.jpg",
             links: {
                 live: "#",
                 github: "#"
@@ -464,7 +464,7 @@ window.siteContent = {
             outcomeLabel: "uptime target",
             outcome: "Strengthens continuity planning across AWS, Azure, and GCP for critical applications.",
             technologies: ["AWS", "Azure", "GCP", "Terraform", "Ansible"],
-            image: "https://github.com/Marubozu-Ousseini/Static-Portfolio-Website/raw/main/images/multicloud.webp",
+            image: "https://www.ousseinioumarou.com/images/multicloud.webp",
             links: {
                 live: "#",
                 github: "#"
@@ -557,7 +557,7 @@ window.siteContent = {
         certificationSubtitle: "Explore my professional certifications and achievements",
         projectsSubtitle: "AI readiness, PDPL-aware data foundations, sovereign cloud alignment, cost control, and secure cloud implementation work",
         skillsSubtitle: "Readiness assessment, compliance-aware architecture, data governance, cost optimization, cloud, and Agentic AI delivery capabilities",
-        contactSubtitle: "Discuss a remote engagement or UAE/GCC on-the-ground consulting roadmap for AI, cloud, compliance, and cost efficiency",
+        contactSubtitle: "Ready to start your AI adoption journey? Meet me in Dubai at DIFC or connect remotely to discuss AI readiness, compliance, and strategy.",
         
     },
 

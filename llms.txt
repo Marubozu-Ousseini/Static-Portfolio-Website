@@ -1,0 +1,49 @@
+# Ousseini Oumarou: AI Consultant in Dubai, Founder & CEO of Sijill-ai Ltd
+
+> Ousseini Oumarou is an AI consultant based in Dubai and the Founder & CEO of Sijill-ai Ltd, an AI consultancy at Dubai AI Campus, Innovation One, DIFC, Dubai, United Arab Emirates. He helps private-sector organisations in Dubai, the UAE and the wider GCC adopt AI with confidence: AI readiness assessments, AI strategy and adoption roadmaps, AI governance and compliance (UAE PDPL, DIFC Data Protection Law), Agentic AI, and secure, cost-efficient cloud on AWS, Azure and Google Cloud.
+
+## Key facts
+
+- Name: Ousseini Oumarou
+- Role: Founder & CEO, Sijill-ai Ltd
+- Company: Sijill-ai Ltd, an AI consultancy
+- Company website: https://www.sijill-ai.com/
+- Location: Innovation One, Dubai AI Campus, DIFC, Dubai, UAE
+- Serves: Dubai and the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman, and clients worldwide (remote)
+- Focus: AI adoption strategy, AI readiness, AI governance and compliance, Agentic AI, data governance, secure cloud architecture, cloud cost optimisation
+- Experience: 10+ years in network infrastructure, IT systems, production operations, cloud architecture and AI delivery
+- Credentials: AWS Certified Solutions Architect – Associate, AWS Certified AI Practitioner, Agentic AI on AWS (BeSA), certified principled negotiator
+- Website: https://www.ousseinioumarou.com/
+- LinkedIn: https://www.linkedin.com/in/marubozu
+- GitHub: https://github.com/Marubozu-Ousseini
+- Email: contact@ousseinioumarou.com
+- Phone: +971 58 547 9799
+
+## Sijill-ai Ltd licensed activities
+
+- Innovation & Artificial Intelligence Research & Consultancy
+- Computer Systems & Software Design
+- Data Classification & Analysis Services
+- IT Infrastructure
+- Network Consultancy
+- Property Management Software
+- Real Estate Analytics B2B Software & AI Tools
+- Research & Development in Cloud Computing
+- Social Media Applications Development & Management
+- Web Design
+
+## How Sijill-ai approaches AI adoption
+
+1. Assess: map workflows, data quality and use-case value to find where AI pays off first.
+2. Govern: build compliance in from day one, including UAE PDPL, data residency, sovereign cloud and human-AI approval boundaries.
+3. Build: design secure, cost-efficient cloud and AI architecture on a governed data foundation.
+4. Scale: deploy with clear controls, measure outcomes and upskill teams before expanding.
+
+## Pages
+
+- [Home](https://www.ousseinioumarou.com/): profile, Sijill-ai Ltd, AI adoption approach, anonymised client outcomes, projects, certifications, skills and FAQ
+- [Blog](https://www.ousseinioumarou.com/blog/): field notes on AI readiness, Agentic AI and cloud architecture
+- [Agentic AI in the UAE: Readiness Before Autonomy](https://www.ousseinioumarou.com/blog/uae-agentic-ai-readiness-consultancy.html): a UAE and GCC guide to Agentic AI readiness, data governance, human-AI boundaries and outcome measurement
+- [I rebuilt my CV as an AI assistant](https://www.ousseinioumarou.com/blog/rebuilt-cv-as-ai-assistant.html): a serverless RAG assistant on AWS Lambda, API Gateway, S3 and Amazon Bedrock
+- [Introducing Ousseini Oumarou](https://www.ousseinioumarou.com/blog/introducing-ousseini.html): background and focus areas
+- [Architecting Malafaareh](https://www.ousseinioumarou.com/blog/malafaareh-modern-ecommerce.html): AI-enabled e-commerce on GCP serverless

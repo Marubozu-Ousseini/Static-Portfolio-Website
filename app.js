@@ -17,8 +17,7 @@ if (typeof siteContent === 'undefined') {
 
 // DOMContentLoaded: populate initial content
 document.addEventListener('DOMContentLoaded', () => {
-    // Basic personal info
-    document.getElementById('nav-name').textContent = siteContent.personalInfo?.name || 'Your Name';
+    // Basic personal info (nav name stays as written in the HTML, in title case)
     document.getElementById('hero-title').textContent = siteContent.personalInfo?.title || 'AI & Cloud Consultant';
     document.getElementById('hero-subtitle').textContent = siteContent.personalInfo?.subtitle || 'Transforming businesses with cutting-edge cloud solutions and AI technologies';
 
@@ -340,15 +339,121 @@ function initializeSocialLinks() {
         a.className = 'social-link';
         a.target = '_blank';
         a.rel = 'noopener noreferrer';
+        a.setAttribute('aria-label', platform.charAt(0).toUpperCase() + platform.slice(1));
         a.innerHTML = `<i class="${mapping[platform] || 'fab fa-link'}"></i>`;
         socialLinksContainer.appendChild(a);
     });
 }
 
 // Navigation Toggle (mobile)
-navToggle?.addEventListener('click', () => { navToggle.classList.toggle('active'); navMenu.classList.toggle('active'); });
+navToggle?.addEventListener('click', () => {
+    const open = navMenu.classList.toggle('active');
+    navToggle.classList.toggle('active', open);
+    navToggle.setAttribute('aria-expanded', String(open));
+});
 // Close mobile menu on link click
-document.querySelectorAll('.nav-link').forEach(link => link.addEventListener('click', () => { navToggle.classList.remove('active'); navMenu.classList.remove('active'); }));
+document.querySelectorAll('.nav-link').forEach(link => link.addEventListener('click', () => {
+    navToggle?.classList.remove('active');
+    navMenu?.classList.remove('active');
+    navToggle?.setAttribute('aria-expanded', 'false');
+}));
+
+// Navbar: solid background once scrolled, and highlight the section in view
+(function initNavState() {
+    const navbar = document.querySelector('.navbar');
+    if (!navbar) return;
+    const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 24);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    const links = Array.from(document.querySelectorAll('.nav-link[href^="#"]'));
+    const sections = links.map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    if (!sections.length || !('IntersectionObserver' in window)) return;
+    const spy = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id && !l.classList.contains('nav-cta')));
+        });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(s => spy.observe(s));
+})();
+
+// Hero: animated neural-network background
+(function initNeuralCanvas() {
+    const canvas = document.getElementById('neural-canvas');
+    if (!canvas || !canvas.getContext) return;
+    const ctx = canvas.getContext('2d');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const colors = ['167,139,250', '96,165,250', '34,211,238'];
+    let nodes = [], w = 0, h = 0, dpr = 1, raf = 0, running = false;
+    const pointer = { x: -9999, y: -9999 };
+
+    function resize() {
+        const rect = canvas.getBoundingClientRect();
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = rect.width; h = rect.height;
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.round(Math.min(90, Math.max(28, (w * h) / 16000)));
+        nodes = Array.from({ length: count }, () => ({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            vx: (Math.random() - 0.5) * 0.28,
+            vy: (Math.random() - 0.5) * 0.28,
+            r: Math.random() * 1.6 + 0.8,
+            c: colors[Math.floor(Math.random() * colors.length)]
+        }));
+    }
+
+    function draw() {
+        ctx.clearRect(0, 0, w, h);
+        const maxDist = Math.min(150, w / 7);
+        for (let i = 0; i < nodes.length; i++) {
+            const a = nodes[i];
+            if (!reduceMotion) {
+                a.x += a.vx; a.y += a.vy;
+                if (a.x < 0 || a.x > w) a.vx *= -1;
+                if (a.y < 0 || a.y > h) a.vy *= -1;
+            }
+            for (let j = i + 1; j < nodes.length; j++) {
+                const b = nodes[j];
+                const dx = a.x - b.x, dy = a.y - b.y;
+                const d = Math.sqrt(dx * dx + dy * dy);
+                if (d < maxDist) {
+                    ctx.strokeStyle = `rgba(${a.c},${(1 - d / maxDist) * 0.22})`;
+                    ctx.lineWidth = 0.8;
+                    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+                }
+            }
+            const pd = Math.hypot(a.x - pointer.x, a.y - pointer.y);
+            if (pd < 180) {
+                ctx.strokeStyle = `rgba(34,211,238,${(1 - pd / 180) * 0.45})`;
+                ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(pointer.x, pointer.y); ctx.stroke();
+            }
+            ctx.fillStyle = `rgba(${a.c},0.9)`;
+            ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2); ctx.fill();
+        }
+        if (running) raf = requestAnimationFrame(draw);
+    }
+
+    function start() { if (!running && !reduceMotion) { running = true; raf = requestAnimationFrame(draw); } }
+    function stop() { running = false; cancelAnimationFrame(raf); }
+
+    resize();
+    draw();
+    let resizeTimer;
+    window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { resize(); draw(); }, 150); });
+    const hero = canvas.parentElement;
+    hero.addEventListener('pointermove', e => { const r = canvas.getBoundingClientRect(); pointer.x = e.clientX - r.left; pointer.y = e.clientY - r.top; if (reduceMotion) draw(); });
+    hero.addEventListener('pointerleave', () => { pointer.x = pointer.y = -9999; });
+    if ('IntersectionObserver' in window) {
+        new IntersectionObserver(([entry]) => (entry.isIntersecting ? start() : stop())).observe(canvas);
+    } else {
+        start();
+    }
+    document.addEventListener('visibilitychange', () => (document.hidden ? stop() : start()));
+})();
 
 // ...existing code...
 
@@ -366,7 +471,7 @@ contactForm?.addEventListener('submit', async (e) => {
 
 // Intersection observer animations
 function initializeMotionEffects() {
-    const animatedItems = document.querySelectorAll('.fade-in, .section-title, .section-subtitle, .about-profile-content, .about-text p, .contact-item, .contact-form');
+    const animatedItems = document.querySelectorAll('.fade-in, .reveal');
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
         animatedItems.forEach(el => el.classList.add('is-visible'));
         return;

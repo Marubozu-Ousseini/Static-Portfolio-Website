@@ -110,3 +110,10 @@ Example response:
 If this returns `status: ok`, the API, model ID, and S3 config are wired correctly.
 
 
+
+## SEO and AI search (GEO/AEO)
+
+- **After editing `config.js`, run `npm run prerender`.** It writes the client outcomes, projects, certifications and skills into `index.html` as static HTML, so crawlers that don't run JavaScript (ChatGPT, Claude, Perplexity and others) can read them. The browser still renders them from `config.js` as before.
+- `llms.txt` is a plain-text summary of who Ousseini is and what Sijill-ai Ltd does, written for AI assistants. Keep it in sync with the site.
+- Structured data (JSON-LD) in `index.html` defines one Person (`#person`) and one Organization (`#sijill-ai`). Blog posts reference the same `#person` ID. Keep the visible FAQ and the `FAQPage` data identical.
+- The canonical domain is `https://www.ousseinioumarou.com`. Use it for every absolute URL.
