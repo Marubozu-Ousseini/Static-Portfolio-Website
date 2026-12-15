@@ -736,6 +736,14 @@ ul, ol { list-style: none; }
     font-size: 0.9rem;
 }
 
+.company-services { grid-template-columns: 1fr; }
+.company-services strong { display: block; margin-bottom: 2px; color: var(--text); }
+.company-licence { margin-top: 16px; color: var(--text-2); font-size: 0.9rem; }
+.company-licence summary { cursor: pointer; color: var(--cyan); }
+.company-licence summary::before { content: "+ "; }
+.company-licence[open] summary::before { content: "− "; }
+.company-licence ul { margin: 10px 0 0; padding-left: 20px; list-style: disc; }
+
 /* ---------- Journey ---------- */
 .journey {
     display: grid;

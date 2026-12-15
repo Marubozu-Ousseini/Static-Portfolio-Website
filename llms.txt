@@ -6,7 +6,7 @@
 
 - Name: Ousseini Oumarou
 - Role: Founder & CEO, Sijill-ai Ltd
-- Company: Sijill-ai Ltd, an AI consultancy
+- Company: Sijill-ai Ltd, an AI consultancy providing AI readiness and remediation for GCC businesses
 - Company website: https://www.sijill-ai.com/
 - Location: Innovation One, Dubai AI Campus, DIFC, Dubai, UAE
 - Serves: Dubai and the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman, and clients worldwide (remote)
@@ -18,6 +18,12 @@
 - GitHub: https://github.com/Marubozu-Ousseini
 - Email: contact@ousseinioumarou.com
 - Phone: +971 58 547 9799
+
+## What Sijill-ai Ltd does
+
+- AI Readiness: a 7-day audit for companies not yet live with AI, showing whether their data is ready
+- AI Remediation: repairs for live AI systems that are leaking data, money or trust
+- Industries: law firms, clinics, real estate, logistics, accounting and consulting
 
 ## Sijill-ai Ltd licensed activities
 
