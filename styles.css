@@ -163,7 +163,7 @@ ul, ol { list-style: none; }
     font-size: 0.72rem;
 }
 
-.section { padding: clamp(72px, 10vw, 128px) 0; position: relative; }
+.section { padding: clamp(32px, 4vw, 48px) 0; position: relative; }
 
 .section-head { max-width: 760px; margin-bottom: clamp(36px, 5vw, 56px); }
 
@@ -736,6 +736,10 @@ ul, ol { list-style: none; }
     font-size: 0.9rem;
 }
 
+.company-logo img { width: min(100%, 300px); height: auto; }
+.sijill-mark { flex: none; width: 20px; height: 20px; }
+.footer-sijill { display: inline-block; margin-top: 12px; }
+.footer-sijill img { width: 110px; height: auto; }
 .company-services { grid-template-columns: 1fr; }
 .company-services strong { display: block; margin-bottom: 2px; color: var(--text); }
 .company-licence { margin-top: 16px; color: var(--text-2); font-size: 0.9rem; }
