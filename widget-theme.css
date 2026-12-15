@@ -15,7 +15,7 @@
 }
 
 #chatbot-container {
-  background: rgba(10, 12, 20, 0.92);
+  background: rgba(19, 32, 63, 0.92);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 22px;
   box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(167, 139, 250, 0.15);
@@ -71,7 +71,7 @@
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 #chatbot-input {
-  background: rgba(5, 6, 10, 0.7);
+  background: rgba(19, 32, 63, 0.7);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 999px;
   color: #eef1f8;
