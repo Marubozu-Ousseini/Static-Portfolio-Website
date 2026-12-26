@@ -148,9 +148,7 @@
           personal.subtitle,
           personal.heroPurpose,
           personal.description,
-          stats.yearsExperience ? stats.yearsExperience + ' years experience' : '',
-          stats.projectsCompleted ? stats.projectsCompleted + ' projects completed' : '',
-          stats.clientsServed ? stats.clientsServed + ' clients served' : ''
+          stats.yearsExperience ? stats.yearsExperience + ' years in IT, including ' + stats.cloudAiYears + ' in cloud and AI' : ''
         ].filter(Boolean).join('. '),
         ['about', 'bio', 'experience', 'consultant']
       );
@@ -333,7 +331,7 @@
           message: [
             personal.name + ' is an ' + personal.title + '.',
             personal.description,
-            site.stats ? 'Portfolio stats: ' + site.stats.yearsExperience + ' experience, ' + site.stats.projectsCompleted + ' projects completed, and ' + site.stats.clientsServed + ' clients served.' : ''
+            site.stats ? 'Experience: ' + site.stats.yearsExperience + ' years in IT, including ' + site.stats.cloudAiYears + ' in cloud and AI.' : ''
           ].filter(Boolean).join('\n'),
           sources: ['config.js: personalInfo', 'config.js: stats']
         };
@@ -466,7 +464,7 @@
           if (matches.length) {
             loadingMsg.textContent = 'I found these portfolio facts:\n' + matches.map(fact => '- ' + fact.title + ': ' + fact.text.slice(0, 220)).join('\n');
           } else {
-            loadingMsg.textContent = 'I can answer questions about Ousseini, his projects, skills, certifications, client outcomes, and contact details. For broader questions, configure CHATBOT_API in .env and open the site through a local server.';
+            loadingMsg.textContent = 'I can answer questions about Ousseini, his projects, skills, certifications, and contact details. For broader questions, configure CHATBOT_API in .env and open the site through a local server.';
           }
           return;
         }
