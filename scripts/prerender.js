@@ -2,7 +2,7 @@
 /**
  * Prerender the JavaScript-built sections of index.html into static HTML.
  *
- * Why: the client outcomes, projects, certifications and skills are built in
+ * Why: the projects, certifications and skills are built in
  * the browser by app.js from config.js. Google renders JavaScript, but most AI
  * crawlers (ChatGPT, Claude, Perplexity and others) read only the raw HTML.
  * Writing the same markup into index.html makes that content visible to them.
@@ -28,7 +28,7 @@ function makeElement(tag) {
   };
 }
 const containers = {};
-['clients-grid', 'projects-grid', 'certifications-grid', 'skills-container'].forEach((id) => { containers[id] = makeElement('div'); });
+['projects-grid', 'certifications-grid', 'skills-container'].forEach((id) => { containers[id] = makeElement('div'); });
 
 const context = {
   console,
@@ -52,7 +52,6 @@ const serialize = (el) => el.children
   .join('\n');
 
 (async () => {
-  context.loadClientOutcomes();
   context.loadProjects();
   context.loadSkills();
   await context.loadCertifications();

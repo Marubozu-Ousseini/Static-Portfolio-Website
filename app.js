@@ -32,8 +32,8 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('about-description').textContent = siteContent.personalInfo?.description || '';
     }
     document.getElementById('years-experience').textContent = siteContent.stats?.yearsExperience || '';
-    document.getElementById('projects-completed').textContent = siteContent.stats?.projectsCompleted || '';
-    document.getElementById('clients-served').textContent = siteContent.stats?.clientsServed || '';
+    document.getElementById('readiness-audit-days').textContent = siteContent.stats?.readinessAuditDays || '';
+    document.getElementById('access-model').textContent = siteContent.stats?.accessModel || '';
 
     // Profile picture
     if (siteContent.personalInfo?.profilePicture) {
@@ -48,7 +48,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (document.getElementById('contact-linkedin')) document.getElementById('contact-linkedin').textContent = siteContent.personalInfo?.socialLinks?.linkedin || '';
 
     // Load dynamic sections
-    loadClientOutcomes();
     loadCertifications();
     loadProjects();
     loadSkills();
@@ -72,63 +71,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-
-// Load anonymized client outcomes
-function loadClientOutcomes() {
-    const clientsGrid = document.getElementById('clients-grid');
-    if (!clientsGrid) return;
-    clientsGrid.innerHTML = '';
-    (siteContent.clientOutcomes || []).forEach((client, index) => clientsGrid.appendChild(createClientOutcomeCard(client, index)));
-}
-
-function createClientOutcomeCard(client, index) {
-    const card = document.createElement('details');
-    card.className = 'client-card fade-in';
-    if (index === 0) card.open = true;
-    card.innerHTML = `
-        <summary class="client-summary">
-            <span class="client-card-topline">
-                <span class="client-index">${String(index + 1).padStart(2, '0')}</span>
-                <span class="client-region">${client.region}</span>
-            </span>
-            <span class="client-summary-main">
-                <span class="client-sector">${client.sector}</span>
-                <span class="client-brief">${client.summary || client.result}</span>
-            </span>
-            <span class="client-toggle" aria-hidden="true"><i class="fas fa-chevron-down"></i></span>
-        </summary>
-        <div class="client-details">
-            <div class="client-metrics">
-                ${(client.metrics || []).map(metric => `
-                    <div class="client-metric">
-                        <span class="metric-value">${metric.value}</span>
-                        <span class="metric-label">${metric.label}</span>
-                        <span class="metric-detail">${metric.detail}</span>
-                    </div>
-                `).join('')}
-            </div>
-            <dl class="client-star">
-                <div>
-                    <dt>Situation</dt>
-                    <dd>${client.situation}</dd>
-                </div>
-                <div>
-                    <dt>Task</dt>
-                    <dd>${client.task}</dd>
-                </div>
-                <div>
-                    <dt>Action</dt>
-                    <dd>${client.action}</dd>
-                </div>
-                <div class="client-result">
-                    <dt>Outcome</dt>
-                    <dd>${client.result}</dd>
-                </div>
-            </dl>
-        </div>
-    `;
-    return card;
-}
 
 // Load Certifications
 async function loadCertifications() {

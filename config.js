@@ -6,8 +6,8 @@ window.siteContent = {
         name: "OUSSEINI OUMAROU",
         title: "Founder & CEO, Sijill-ai Ltd",
         subtitle: "I help organisations in Dubai, the UAE and across the GCC adopt AI with confidence, from readiness and compliance to secure, cost-efficient systems that deliver real business value.",
-        heroPurpose: "I lead <strong>Sijill-ai Ltd</strong> in Dubai. We get company data ready for AI, and fix AI that is already live.",
-        description: "As Founder of Sijill-ai Ltd, an AI consultancy at Dubai AI Campus in DIFC, I partner with leadership and engineering teams to turn AI ambition into governed, measurable results. We assess AI readiness, build compliance in from day one, including UAE PDPL and sovereign cloud requirements, strengthen data foundations, design secure cloud architecture, and deploy AI systems with clear controls. We work on the ground in Dubai and remotely with clients worldwide.",
+        heroPurpose: "I lead <strong>Sijill-ai Ltd</strong> in Dubai. We give companies a clear baseline before they adopt AI, and fix AI that is already live.",
+        description: "As Founder of Sijill-ai Ltd, an AI consultancy at Dubai AI Campus in DIFC, I partner with leadership and engineering teams to turn AI ambition into governed, measurable results. We assess AI readiness, build compliance in from day one, including UAE PDPL and sovereign cloud requirements, strengthen data foundations, design secure cloud architecture, and deploy AI systems with clear controls. Based in Dubai, available across the UAE and the GCC.",
         email: "contact@ousseinioumarou.com",
         phone: "+971 58 547 9799",
         socialLinks: {
@@ -149,117 +149,10 @@ window.siteContent = {
     // About Section Statistics
     stats: {
         yearsExperience: "10+",
-        projectsCompleted: "50+",
-        clientsServed: "7+"
+        cloudAiYears: "3",
+        readinessAuditDays: "7",
+        accessModel: "Read-only"
     },
-
-    clientOutcomes: [
-        {
-            region: "UAE",
-            sector: "Private-Sector AI, Cloud & PDPL Readiness",
-            summary: "Readiness baseline for a UAE business preparing AI adoption while accounting for sovereign cloud expectations, PDPL exposure, and operational cost.",
-            situation: "A growth-stage company wanted to introduce AI-assisted workflows across customer operations and internal knowledge search, but data ownership, cloud residency, and privacy controls were unclear.",
-            task: "Build a readiness baseline across data maturity, PDPL-sensitive processing, cloud architecture, human-AI decision boundaries, cost exposure, and measurable business outcomes.",
-            action: "Mapped five high-value workflows, classified customer and operational datasets, scored cloud and data-residency risks, identified cost drivers, and defined approval gates for AI-assisted execution.",
-            result: "Produced an executive readiness map that prioritized one low-risk AI pilot, flagged two data workflows for remediation, and defined seven compliance and cost controls before deployment.",
-            metrics: [
-                { label: "Pilot selection speed", value: "3x faster", detail: "Reduced selection workshops from an estimated 3 weeks to 1 week." },
-                { label: "Estimated cost avoidance", value: "AED 110K", detail: "Deferred unsuitable pilot work before cloud, vendor, and integration spend." },
-                { label: "Scale readiness", value: "3 workflows ranked", detail: "Created a reusable scoring model for future business workflows." },
-                { label: "Compliance lift", value: "7 controls", detail: "Defined approval, audit, escalation, data-use, and cost gates before rollout." }
-            ]
-        },
-        {
-            region: "UAE",
-            sector: "Retail & E-Commerce Group",
-            summary: "Generative AI recommendation pilot prepared with a smaller, safer customer data footprint.",
-            situation: "A merchandising team wanted generative AI product recommendations using customer behavior and order history.",
-            task: "Separate useful personalization signals from sensitive customer attributes before model experimentation.",
-            action: "Built a data classification matrix, tokenization plan, and AI-use policy covering consent, retention, prompt handling, and vendor review.",
-            result: "Cut the pilot dataset from 38 fields to 16 approved fields and lowered privacy review time from three weeks to five business days.",
-            metrics: [
-                { label: "Data minimization", value: "58%", detail: "Reduced pilot fields from 38 to 16 approved attributes." },
-                { label: "Review time saved", value: "60%", detail: "Lowered privacy review cycle from 15 business days to 6." },
-                { label: "Estimated cost saved", value: "AED 45K", detail: "Reduced expected legal, vendor, and data-cleanup rework before build." },
-                { label: "Risk reduction", value: "High", detail: "Excluded sensitive attributes before personalization experiments." }
-            ]
-        },
-        {
-            region: "United States",
-            sector: "Fintech Operations Team",
-            summary: "AI summarization workflow prepared for regulated support and transaction review operations.",
-            situation: "Analysts were manually reviewing support tickets and transaction exceptions, creating backlog and inconsistent risk notes.",
-            task: "Assess readiness for an AI summarization workflow that would not leak financial or customer identifiers.",
-            action: "Designed redaction rules, least-privilege data access, logging requirements, and a human-review workflow for AI-generated summaries.",
-            result: "Enabled a compliant proof of concept that reduced analyst review prep by 41% while keeping every AI output under human approval.",
-            metrics: [
-                { label: "Time saved", value: "32%", detail: "Reduced analyst preparation time on exception summaries." },
-                { label: "Approval coverage", value: "100%", detail: "Kept every AI-generated summary under human review." },
-                { label: "Auditability", value: "Full trace", detail: "Added logging requirements for prompt, output, and reviewer decisions." },
-                { label: "Estimated cost saved", value: "$38K", detail: "Projected annual analyst time savings after controlled rollout." }
-            ]
-        },
-        {
-            region: "UAE",
-            sector: "Real Estate Developer",
-            summary: "Cross-department data readiness roadmap for AI search, service automation, and executive reporting.",
-            situation: "Sales, facilities, and finance teams each held different customer and property records with no shared governance model.",
-            task: "Create an AI readiness view for document search, customer service automation, and executive reporting.",
-            action: "Inventoried critical datasets, ranked use cases by risk, and recommended a cloud data zone pattern with role-based access and audit trails.",
-            result: "Prioritized three low-risk AI use cases and deferred two high-risk automations until ownership and retention controls were fixed.",
-            metrics: [
-                { label: "Use-case prioritization", value: "3 approved", detail: "Identified three low-risk use cases suitable for near-term pilots." },
-                { label: "Estimated cost avoidance", value: "AED 75K", detail: "Deferred two automations likely to fail without ownership and retention controls." },
-                { label: "Scaling speed", value: "1.5x", detail: "Recommended a reusable cloud data zone instead of department-by-department builds." },
-                { label: "Control maturity", value: "Role-based", detail: "Moved access design from informal sharing to auditable role-based controls." }
-            ]
-        },
-        {
-            region: "United States",
-            sector: "Logistics Provider",
-            summary: "Operational data quality baseline for forecasting and AI-assisted dispatch readiness.",
-            situation: "Dispatch and route data was ready for optimization, but operational data quality varied by branch.",
-            task: "Evaluate whether route, delivery, and exception data could power reliable forecasting and AI-assisted dispatch.",
-            action: "Profiled completeness, duplication, and latency across operational datasets, then defined quality thresholds and escalation rules.",
-            result: "Raised forecast-ready records from 64% to 89% and identified the two branch processes causing most data-quality failures.",
-            metrics: [
-                { label: "Forecast-ready data", value: "+25 pts", detail: "Improved usable operational records from 64% to 89%." },
-                { label: "Manual cleanup saved", value: "8 hrs/week", detail: "Reduced recurring dispatch data correction work." },
-                { label: "Estimated cost saved", value: "$24K", detail: "Projected annual operations time savings from cleaner dispatch data." },
-                { label: "Root-cause focus", value: "2 processes", detail: "Isolated the branch workflows responsible for most quality failures." }
-            ]
-        },
-        {
-            region: "UAE",
-            sector: "Professional Services Firm",
-            summary: "Shadow AI usage converted into an approved internal operating model for client-document handling.",
-            situation: "Consultants were testing public AI tools with client documents outside a formal approval process.",
-            task: "Stop uncontrolled AI use without blocking productivity gains.",
-            action: "Created an acceptable-use policy, vendor intake checklist, data sensitivity labels, and a secure prompt workflow for internal knowledge search.",
-            result: "Moved AI use from shadow workflows into an approved operating model and reduced unapproved document uploads to near zero in the first month.",
-            metrics: [
-                { label: "Unauthorized uploads", value: "<5/month", detail: "Reduced unapproved client-document uploads to a monitored exception queue." },
-                { label: "Policy adoption", value: "75%+", detail: "Drove practical AI-use rules across consultant teams." },
-                { label: "Estimated cost saved", value: "AED 35K", detail: "Reduced review rework and avoided ad hoc vendor assessment cycles." },
-                { label: "Risk reduction", value: "Critical", detail: "Closed the highest-risk shadow AI behavior without stopping useful experimentation." }
-            ]
-        },
-        {
-            region: "United States",
-            sector: "Manufacturing Supplier",
-            summary: "Predictive maintenance investment gated until asset, log, and inventory data became measurable.",
-            situation: "Leadership wanted predictive maintenance, but machine logs, maintenance notes, and parts inventory were disconnected.",
-            task: "Determine the minimum data foundation needed before investing in model development.",
-            action: "Mapped operational data lineage, flagged missing timestamps and asset IDs, and designed a staged cloud ingestion and governance plan.",
-            result: "Avoided premature model spend and produced a 30-day remediation plan that made the first maintenance use case measurable.",
-            metrics: [
-                { label: "Estimated cost avoidance", value: "$55K", detail: "Prevented premature model development before usable maintenance data existed." },
-                { label: "Readiness timeline", value: "30 days", detail: "Defined a short remediation path to make the first use case measurable." },
-                { label: "Data completeness", value: "+32 pts", detail: "Targeted missing asset IDs and timestamps as the highest-leverage fixes." },
-                { label: "Scale path", value: "Phased", detail: "Separated ingestion, governance, and pilot modeling into controlled stages." }
-            ]
-        }
-    ],
 
     // Projects Section
     projects: [
@@ -576,7 +469,7 @@ window.siteContent.chatbot = window.siteContent.chatbot || {};
 window.siteContent.chatbot.faqs = window.siteContent.chatbot.faqs || [
     'Which AI and cloud projects are most relevant?',
     'How do you help with UAE/GCC AI readiness and PDPL?',
-    'What client outcomes can you share?',
+    'What does Sijill-ai do?',
     'What certifications do you have?',
     'What are your core AI, cloud, and data skills?',
     'Tell me about your consulting background',
