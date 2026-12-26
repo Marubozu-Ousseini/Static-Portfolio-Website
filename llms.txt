@@ -21,7 +21,7 @@
 
 ## What Sijill-ai Ltd does
 
-- AI Readiness: a 7-day audit for companies not yet live with AI, showing whether their data is ready
+- AI Readiness: a 7-day audit that gives companies a baseline before they adopt AI: what data they hold, who can reach it, and whether it is ready
 - AI Remediation: repairs for live AI systems that are leaking data, money or trust
 - Industries: law firms, clinics, real estate, logistics, accounting and consulting
 

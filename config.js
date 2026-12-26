@@ -6,7 +6,7 @@ window.siteContent = {
         name: "OUSSEINI OUMAROU",
         title: "Founder & CEO, Sijill-ai Ltd",
         subtitle: "I help organisations in Dubai, the UAE and across the GCC adopt AI with confidence, from readiness and compliance to secure, cost-efficient systems that deliver real business value.",
-        heroPurpose: "I lead <strong>Sijill-ai Ltd</strong> in Dubai. We get company data ready for AI, and fix AI that is already live.",
+        heroPurpose: "I lead <strong>Sijill-ai Ltd</strong> in Dubai. We give companies a clear baseline before they adopt AI, and fix AI that is already live.",
         description: "As Founder of Sijill-ai Ltd, an AI consultancy at Dubai AI Campus in DIFC, I partner with leadership and engineering teams to turn AI ambition into governed, measurable results. We assess AI readiness, build compliance in from day one, including UAE PDPL and sovereign cloud requirements, strengthen data foundations, design secure cloud architecture, and deploy AI systems with clear controls. Based in Dubai, available across the UAE and the GCC.",
         email: "contact@ousseinioumarou.com",
         phone: "+971 58 547 9799",
