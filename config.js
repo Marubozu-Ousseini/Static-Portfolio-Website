@@ -428,8 +428,8 @@ window.siteContent = {
 
     // Contact Form Configuration
     contact: {
-        submitUrl: window.getEnv ? window.getEnv('CONTACT_FORM_URL') : "https://formspree.io/f/mblzpwqr",
-        email: window.getEnv ? window.getEnv('CONTACT_EMAIL') : "contact@ousseinioumarou.com",
+        submitUrl: (window.getEnv && window.getEnv('CONTACT_FORM_URL')) || "https://formspree.io/f/mblzpwqr",
+        email: (window.getEnv && window.getEnv('CONTACT_EMAIL')) || "contact@ousseinioumarou.com",
         successMessage: "Thank you for your message! I'll get back to you soon.",
         errorMessage: "Sorry, there was an error sending your message. Please try again.",
         
