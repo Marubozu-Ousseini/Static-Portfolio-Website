@@ -405,7 +405,9 @@ contactForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
     const formData = new FormData(contactForm);
     try {
-        const res = await fetch(siteContent.contact?.submitUrl || '#', { method: 'POST', body: formData, headers: { 'Accept': 'application/json' } });
+        const submitUrl = siteContent.contact?.submitUrl;
+        if (!submitUrl) throw new Error('Contact form address is not configured');
+        const res = await fetch(submitUrl, { method: 'POST', body: formData, headers: { 'Accept': 'application/json' } });
         if (res.ok) { alert(siteContent.contact?.successMessage || 'Message sent'); contactForm.reset(); }
         else throw new Error('Network error');
     } catch (err) { console.error(err); alert(siteContent.contact?.errorMessage || 'Error sending message'); }
